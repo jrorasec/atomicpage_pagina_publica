@@ -1,0 +1,94 @@
+/* Seção de contato e redes sociais */
+.section-contato {
+    background: #f9fafb;
+    padding: 80px 0;
+}
+
+.contato-container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding-left: 120px;
+    padding-right: 120px;
+}
+
+.contato-titulo {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    color: #1a202c;
+}
+
+.contato-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+@media (min-width: 768px) {
+    .contato-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* Card de contato e redes sociais */
+.card-info {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    min-height: 110px;
+    transition: box-shadow 0.2s;
+}
+
+.card-info:hover {
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+}
+
+.card-info-icon {
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+}
+
+.card-info-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-info-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #1a202c;
+    margin-bottom: 0.25rem;
+}
+
+.card-info-desc {
+    font-size: 1rem;
+    color: #4b5563;
+}
+
+a {
+    color: #2563eb;
+    /* mesma cor do btn-primary */
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: #1e40af;
+    /* cor mais escura para hover, opcional */
+
+}
+
+.link-bg {
+  background-color: transparent;
+  transition: background-color 0.2s;
+}
+
+.link-bg:hover {
+  background-color: #f1f3f5; /* exemplo de cinza claro */
+}

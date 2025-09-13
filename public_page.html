@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descrição da sua página">
+  <title>Nome do perfil - Profissão/atividade</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="src/images/favicon.ico">
+
+  <!-- DaisyUI -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles/typography.css">
+  <link rel="stylesheet" href="styles/main.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Maven+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+
+</head>
+
+<body class="bg-base-100 text-base-content">
+  <header class="w-full">
+    <!-- Logo + Navbar -->
+    <div class="w-full">
+      <div class="max-w-[1440px] mx-auto px-[120px]">
+        <div class="navbar pt-5 pb-5">
+          <div class="flex-1">
+            <img src="src/images/logo_mental_health.jpg" alt="Logo">
+          </div>
+          <div class="flex-none">
+            <ul class="menu menu-horizontal px-1">
+              <li><a class="link-bg">Quem Somos</a></li>
+              <li><a class="link-bg">Produtos e Serviços</a></li>
+              <li><a class="link-bg">Contato</a></li>
+              <li><a class="link-bg">Onde estamos</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="w-full">
+      <div class="max-w-[1440px] mx-auto px-[120px] mt-20">
+        <div class="hero">
+          <div class="hero-content flex-col lg:flex-row-reverse gap-[80px] items-start">
+            <img src="src/images/image_hero.png" alt="Serviço de acompanhamento de terapêutico"
+              class="max-w-[480px] max-h-[480px] w-full h-full object-cover rounded-xl shadow-2xl" />
+
+            <div>
+              <h1 class="text-5xl font-bold mb-6">Melhoro sua saúde mental para alcançar bem-estar e equilíbrio</h1>
+              <p class="mb-6">
+                Em um ambiente acolhedor e confidencial, você terá o apoio necessário para explorar seus pensamentos e
+                sentimentos e encontrar soluções para os seus problemas.
+              </p>
+              <button class="btn btn-primary px-[80px] py-[40px] text-[18px]"
+                style="border-radius:8px; margin-top: 24px; color: white;">
+                Quero agendar um atendimento
+              </button>
+            </div>
+          </div>
+        </div>
+  </header>
+
+  <main>
+
+    <!-- Seção Quem Somos -->
+
+    <section class="w-full py-[80px]">
+      <div class="max-w-[1440px] mx-auto px-[120px] bg-[#f9fafb] p-20">
+        <h2>Quem Somos</h2>
+        <div class="flex gap-8 mt-12">
+
+          <!-- Container 1 -->
+
+          <div class="bg-white border border-[#dee2e6] p-10 w-[635px] text-left rounded-[20px] shrink-0">
+            <h3 class="mb-4">Somos a MentalHealth</h3>
+            <p>
+              Com anos de experiência, oferecemos um atendimento profissional e humanizado, construindo uma relação de
+              confiança e parceria com cada paciente. Através de terapias personalizadas, você terá a oportunidade de
+              desenvolver suas habilidades e recursos internos.
+            </p>
+          </div>
+
+          <!-- Container 2 -->
+
+          <div class="bg-white border border-[#dee2e6] p-10 text-left rounded-[20px] flex-1">
+            <h3 class="mb-4">Horários de atendimento</h3>
+            <p>
+              Segunda a sexta: 8h-18h<br />
+              Sábado: 8h-13h<br />
+              Domingo: Não abre<br />
+              Feriados: 8h-13h<br />
+            </p>
+          </div>
+        </div>
+    </section>
+
+    <!-- Produtos e serviços -->
+    <section class="w-full py-[80px]">
+      <div class="max-w-[1440px] mx-auto px-[120px]">
+        <h2>Produtos e serviços</h2>
+
+        <div class="flex gap-8 justify-center mt-12">
+          <!-- Card 1 -->
+          <div class="card bg-base-100 w-96 shadow-sm">
+            <figure>
+              <img src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp" alt="Shoes" />
+            </figure>
+            <div class="card-body">
+              <h4 class="card-title">Sessão de terapia presencial</h4>
+              <p class="p-titulo_produto">Sessão única de terapia presencial em consultório especializado.</p>
+              <p class="p-desc_produto">Presencial - 50 minutos</p>
+              <div class="card-actions justify-start">
+                <button class="btn btn-primary h-[56px] w-full" style="border-radius:8px;">Agendar</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="card bg-base-100 w-96 shadow-sm">
+            <figure>
+              <img src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp" alt="Shoes" />
+            </figure>
+            <div class="card-body">
+              <h4 class="card-title">Sessão de terapia online</h4>
+              <p class="p-titulo_produto">Sessão única de terapia presencial online (remoto) via Google Meet ou WhatsApp
+              </p>
+              <p class="p-desc_produto">Remoto - 50 minutos</p>
+              <div class="card-actions justify-start">
+                <button class="btn btn-primary h-[56px] w-full" style="border-radius:8px;">Agendar</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="card bg-base-100 w-96 shadow-sm">
+            <figure>
+              <img src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp" alt="Shoes" />
+            </figure>
+            <div class="card-body">
+              <h4 class="card-title">Pacote de sessões online</h4>
+              <p class="p-titulo_produto">4 sessões de terapia presencial online (remoto) via Google Meet ou WhatsApp
+              </p>
+              <p class="p-desc_produto">Híbrido - 50 minutos cada</p>
+              <div class="card-actions justify-start">
+                <button class="btn btn-primary h-[56px] w-full" style="border-radius:8px;">Agendar</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="w-full">
+      <div class="max-w-[1440px] mx-auto px-[120px] bg-[#f9fafb] py-24">
+        <div class="flex gap-8 items-start">
+          <!-- Formulário à esquerda -->
+          <div class="flex-1">
+            <h2 class="mb-4">Fale conosco</h2>
+            <p class="mb-8">Estamos à disposição para tirar suas dúvidas.</p>
+
+            <form class="flex flex-col gap-6 mt-12" autocomplete="off">
+              <div class="form-control w-full max-w-[480px]">
+                <label for="nome" class="mb-2 block text-base font-medium">Nome</label>
+                <input id="nome" name="nome" type="text" placeholder="Adamastor Siqueira"
+                  class="input input-bordered w-full rounded-[8px] h-[48px] input-large" required autocomplete="name" />
+              </div>
+
+              <div class="form-control w-full max-w-[480px]">
+                <label for="email" class="mb-2 block text-base font-medium">E-mail</label>
+                <input id="email" name="email" type="email" placeholder="meuegmail@email.com"
+                  class="input input-bordered w-full rounded-[8px] h-[48px] input-large" required
+                  autocomplete="email" />
+              </div>
+
+              <div class="form-control w-full max-w-[480px]">
+                <label for="telefone" class="mb-2 block text-base font-medium">Telefone/WhatsApp</label>
+                <input id="telefone" name="telefone" type="tel" placeholder="11 9900-9090"
+                  class="input input-bordered w-full rounded-[8px] h-[48px]" required autocomplete="tel" />
+              </div>
+
+              <div class="form-control w-full max-w-[480px]">
+                <label for="mensagem" class="mb-2 block text-base font-medium">Mensagem</label>
+                <textarea id="mensagem" name="mensagem"
+                  class="textarea textarea-bordered w-full rounded-[8px] h-[40px] input-large"
+                  placeholder="Digite a sua mensagem" required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary w-[480px] text-[18px] px-[40px] py-[24px] rounded-lg">
+                Enviar mensagem
+              </button>
+            </form>
+          </div>
+
+          <!-- Imagem à direita -->
+          <div class="flex-1">
+            <img src="src/images/img_faleconosco.png" alt="Pessoa fazendo anotações"
+              class="w-full h-auto rounded-[20px] object-cover" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Seção Contatos e Redes Sociais -->
+      <div class="max-w-[1440px] mx-auto px-[120px] py-[40px] bg-[#f9fafb]">
+        <!-- Contatos -->
+        <h3 class="text-3xl font-bold mb-8">Contato</h3>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-24 mt-12">
+          <div class="bg-white rounded-[16px] border border-[#e5e7eb] p-6">
+            <span class="block text-lg font-semibold mb-2">Telefone</span>
+            <span class="block text-base text-gray-600">11 3600 0000</span>
+          </div>
+          <div class="bg-white rounded-[16px] border border-[#e5e7eb] p-6">
+            <span class="block text-lg font-semibold mb-2">Celular</span>
+            <span class="block text-base text-gray-600">11 96000 0000</span>
+          </div>
+          <div class="bg-white rounded-[16px] border border-[#e5e7eb] p-6">
+            <span class="block text-lg font-semibold mb-2">WhatsApp</span>
+            <span class="block text-base text-gray-600">11 96000 0000</span>
+          </div>
+          <div class="bg-white rounded-[16px] border border-[#e5e7eb] p-6">
+            <span class="block text-lg font-semibold mb-2">Email</span>
+            <span class="block text-base text-gray-600">mentalhealth@gmail.com</span>
+          </div>
+        </div>
+
+        <!-- Redes sociais -->
+        <h3 class="text-3xl font-bold mb-8">Redes sociais</h3>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mt-12">
+          <div class="bg-white rounded-[16px] border border-[#e5e7eb] p-6 flex items-center gap-4">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/250px-Instagram_logo_2022.svg.png"
+              alt="Instagram" class="w-8 h-8" />
+            <div>
+              <span class="block text-lg font-semibold">Instagram</span>
+              <span class="block text-base text-gray-600">/mentalhealth</span>
+            </div>
+          </div>
+          <div class="bg-white rounded-[16px] border border-[#e5e7eb] p-6 flex items-center gap-4">
+
+            <img src="https://upload.wikimedia.org/wikipedia/en/thumb/0/04/Facebook_f_logo_%282021%29.svg/2048px-Facebook_f_logo_%282021%29.svg.png" alt="Facebook"
+              class="w-8 h-8" />
+            <div>
+              <span class="block text-lg font-semibold">Facebook</span>
+              <span class="block text-base text-gray-600">/mentalhealth</span>
+            </div>
+          </div>
+          <div class="bg-white rounded-[16px] border border-[#e5e7eb] p-6 flex items-center gap-4">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn"
+              class="w-8 h-8" />
+            <div>
+              <span class="block text-lg font-semibold">LinkedIn</span>
+              <span class="block text-base text-gray-600">/mentalhealth</span>
+            </div>
+          </div>
+          <div class="bg-white rounded-[16px] border border-[#e5e7eb] p-6 flex items-center gap-4">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/twitter/twitter-original.svg" alt="X"
+              class="w-8 h-8" />
+            <div>
+              <span class="block text-lg font-semibold">X</span>
+              <span class="block text-base text-gray-600">/mentalhealth</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Seção Onde Fica -->
+
+    <section class="w-full">
+      <div class="max-w-[1440px] mx-auto px-[120px] bg-[#f9fafb] pb-24">
+        <h3 class="text-3xl font-bold mb-8 pt-12">Onde fica</h3>
+        <div class="bg-white rounded-[20px] border border-[#e5e7eb] p-12 mt-12">
+          <h3 class="text-xl font-semibold mb-2">Avenida Paulista, 900 - Bela Vista</h3>
+          <p class="text-base text-gray-600 mb-6">São Paulo - SP</p>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.944013942746!2d-46.64820468447585!3d-23.56409898467309!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c7e4c7e4e7%3A0x7e4e4e4e4e4e4e4e!2sAv.%20Paulista%2C%20900%20-%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2001310-100!5e0!3m2!1spt-BR!2sbr!4v1694012345678!5m2!1spt-BR!2sbr"
+            width="100%" height="450" style="border:0; border-radius:12px;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+    <!-- ...existing code... -->
+
+  </main>
+
+  <footer class="w-full items-center">
+    <div class="max-w-[1440px] mx-auto px-[120px] bg-[#F1F3F5] py-8">
+      <aside class="flex justify-center items-center">
+        <a href="#">
+          <img src="src/images/logo_atomicpage.png" alt="Logo" class="w-40">
+        </a>
+      </aside>
+    </div>
+  </footer>
+</body>
+
+</html>
